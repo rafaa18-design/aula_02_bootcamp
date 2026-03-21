@@ -141,19 +141,126 @@
 
 
 # 20. Escreva um programa que verifique se dois números fornecidos pelo usuário são diferentes.
-n1 = int(input("insira um numero: "))
-n2 = int(input("insira outro numero: "))
+# n1 = int(input("insira um numero: "))
+# n2 = int(input("insira outro numero: "))
 
-if (n1 != n2):
-    print("Números diferentes")
-else:
-    print("Números iguais")
+# if (n1 != n2):
+#     print("Números diferentes")
+# else:
+#     print("Números iguais")
 
 
 # #### try-except e if
 
 # 21: Conversor de Temperatura
+# try:
+#     temperatura = float(input("Digite a temperatura: "))
+#     forma = input("Transformar para Celsius ou Fahrenheit: (C / F)  ")
+#     if(forma == "c"):
+#         celsius = (temperatura - 32)/1.8
+#         print(f"Temperatura em Celsius: {round(celsius,1)}ºC")
+#     elif(forma == "f"):
+#         fahrenheit = (temperatura * 1.8) + 32
+#         print(f"Temperatura em Fahrenheit: {round(fahrenheit,1)}ºF")
+#     else:
+#         print("Informe qual temperatura que transformar C ou F")
+# except ValueError:
+#     erro = "INSIRA UM NÚMERO"
+#     print(erro)        
+        
+    
 # 22: Verificador de Palíndromo
+# palavra = input("Verificar se a políndromo: ")
+# if not isinstance(palavra, int):
+#     try:  
+#         palavra_convertida = str(palavra) 
+#         palavra_invertida = palavra_convertida[::-1]
+
+#         if(palavra_convertida == palavra_invertida):
+#             print(f"Políndromo: {palavra_convertida} / {palavra_invertida}")
+#         else:
+#             print(f"não é um políndromo: {palavra_convertida} / {palavra_invertida}")        
+            
+#     except ValueError:
+#         print("informe uma palavra e não número")            
+
 # 23: Calculadora Simples
+# import math
+
+# n1 = float(input("Digite o 1º número: "))
+# operacao = input("Qual operação quer fazer (+ - * / **): ")
+# n2 = float(input("Digite o 2º número: "))
+
+# frac, inteira = math.modf(n1)
+# frac2, inteira2 = math.modf(n2)
+
+# try:
+#     if (frac == 0.0):
+#         if(frac2 == 0.0):
+#             if(operacao == "+"):
+#                 resultado = n1 + n2
+#                 print(f"{int(n1)} + {int(n2)} = {int(resultado)}")
+#             elif(operacao == "-"):
+#                 resultado = n1 - n2
+#                 print(f"{int(n1)} - {int(n2)} = {int(resultado)}")    
+#             elif(operacao == "*"):
+#                 resultado = n1 * n2
+#                 print(f"{int(n1)} * {int(n2)} = {int(resultado)}")    
+#             elif(operacao == "/"):
+#                 resultado = n1 / n2
+#                 print(f"{int(n1)} / {int(n2)} = {int(resultado)}")    
+#             elif(operacao == "**"):
+#                 resultado = n1 ** n2
+#                 print(f"{int(n1)}**{int(n2)} = {int(resultado)}")
+#     else:
+#         if(operacao == "+"):
+#             resultado = n1 + n2
+#             print(f"{n1} + {n2} = {round(resultado,1)}")
+#         elif(operacao == "-"):
+#             resultado = n1 - n2
+#             print(f"{n1} - {n2} = {round(resultado,1)}")    
+#         elif(operacao == "*"):
+#             resultado = n1 * n2
+#             print(f"{n1} * {n2} = {round(resultado,1)}")    
+#         elif(operacao == "/"):
+#             resultado = n1 / n2
+#             print(f"{n1} / {n2} = {round(resultado,1)}")    
+#         elif(operacao == "**"):
+#             resultado = n1 ** n2
+#             print(f"{n1}**{n2} = {round(resultado,1)}")
+# except ZeroDivisionError:
+#     print(f"{n1} não pode ser dividido por 0")            
+
 # 24: Classificador de Números
+
+# try:
+#         numero = int(input("Digite um número: "))
+
+#         if isinstance(numero,int):    
+#             if (numero > 0):
+#                 print(f"{numero} é positivo")
+#             elif(numero < 0):
+#                 print(f"{numero} é negativo ")
+#             else:
+#                 print(f"Número é {numero}")
+#             if (numero % 2 == 0):
+#                 print(f"{numero} é par")
+#             else:
+#                 print(f"{numero} é ímpar")
+# except ValueError as erro:
+#         print(f"{erro}Digite um número inteiro!")            
+
+        
+
 # 25: Conversão de Tipo com Validação
+
+# try:
+#     numeros = input("Escreva lista de números: ")
+#     lista_numeros = numeros.split(",")
+#     lista_convertida = [int(x.strip()) for x in lista_numeros]
+
+#     print(type(lista_convertida))
+#     print(lista_convertida)
+
+# except ValueError:
+#     print("Erro na lista")    
